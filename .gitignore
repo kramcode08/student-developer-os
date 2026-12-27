@@ -1,0 +1,20 @@
+node_modules/
+dist/
+test-results/
+playwright-report/
+.DS_Store
+*.local
+*.log
+build/
+
+# Local workspace and backup files
+Workspace.json
+Previous.json
+Before-*.json
+Exports/
+student-os-*.json
+Student Developer OS*.json
+*.app/
+*.zip
+.env
+.env.*
